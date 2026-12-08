@@ -26,12 +26,7 @@ const USER_AGENT =
  * with its reason. A host lands here only when it refuses automated clients
  * (403, 429 or 999) or cannot exist yet; it is never passed silently.
  */
-const NOT_CHECKED = [
-  {
-    prefix: "https://github.com/azure-kirin/sable-contract/",
-    reason: "this repository itself: its pages and CI badge answer once it is published",
-  },
-];
+const NOT_CHECKED = [];
 
 const notChecked = (url) => NOT_CHECKED.find(({ prefix }) => url.startsWith(prefix));
 
