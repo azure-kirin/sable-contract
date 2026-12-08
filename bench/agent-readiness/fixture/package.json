@@ -1,0 +1,11 @@
+{
+  "name": "sable-consumer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "sable lint"
+  }
+}

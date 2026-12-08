@@ -1,0 +1,89 @@
+{
+  "$comment": "expectedComponents is for scoring only and is never shown to the agent. An entry that is a list means any one of those exports satisfies it.",
+  "prompts": [
+    {
+      "id": "app-shell",
+      "category": "page-setup",
+      "prompt": "Set up the main screen of a reading app on a phone: a header with the app name and a shortcut to the profile, navigation at the bottom of the screen to switch between Home, Library, Search and Settings with Home selected, and the page itself titled \"Home\" with a short welcome line. The header and the bottom navigation stay in place while the page scrolls.",
+      "expectedComponents": ["TopBar", "BottomBar", "PageContent"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "task-list",
+      "category": "list-with-filters",
+      "prompt": "Build a tasks screen: a list of eight tasks, each with a title, a due date and whether it is open, in progress or done. Above the list, people can narrow it down by status and look up a task by its title. When nothing matches, show a friendly message with a way to clear what they picked.",
+      "expectedComponents": ["Filters", "EmptyState"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "new-contact",
+      "category": "form-in-overlay",
+      "prompt": "On a contacts screen, add an \"Add contact\" action that slides a panel up from the bottom with a short form: name (required), email, phone and a note. The panel has Cancel and Save; Save stays unavailable until a name is entered, and closing the panel throws away what was typed.",
+      "expectedComponents": [
+        ["Sheet", "SheetIOS"],
+        "FormField",
+        "Input",
+        "Textarea",
+        "Button"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "settings",
+      "category": "settings",
+      "prompt": "Design a settings screen for a calendar app, in three groups. Notifications: email reminders on or off, push reminders on or off, and how long before an event to remind (5, 15 or 30 minutes). Appearance: whether the week starts on Monday or Sunday. Account: the signed-in email address and a sign-out action that clearly reads as destructive.",
+      "expectedComponents": [
+        "SettingRow",
+        "Switch",
+        ["Select", "SegmentedControl", "RadioGroup"]
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "invoices",
+      "category": "data-display",
+      "prompt": "Show the invoices of an accounting tool in rows and columns: number, client, amount, due date and status (paid, due or overdue). People can sort by amount and by due date, and every row has a menu with View, Download and Delete, where Delete is set apart as the dangerous one.",
+      "expectedComponents": [["DataTable", "Table"], "Dropdown", "Badge"],
+      "complexity": "complex"
+    },
+    {
+      "id": "password-field",
+      "category": "judgment",
+      "prompt": "Create a sign-in form with an email field and a password field. The password field has an eye control at its end that shows or hides the password; it can be reached with the keyboard and tells screen-reader users whether the password is visible right now. Under the fields, a primary \"Sign in\" action and a quieter \"Forgot password?\" that goes to the reset page.",
+      "expectedComponents": ["FormField", "Input", "Button"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "notifications-bell",
+      "category": "overlay-content",
+      "prompt": "Add a bell to the app's header that shows how many notifications are unread. Pressing it opens a small panel anchored to the bell with the latest notifications, newest first and grouped by day, each one marked read or unread, and a way to mark them all as read.",
+      "expectedComponents": ["TopBar", "Popover", "NotificationFeed"],
+      "complexity": "complex"
+    },
+    {
+      "id": "team-directory",
+      "category": "people",
+      "prompt": "Make a team directory: twelve people in a compact list, each with a photo or initials, name, role and location. Choosing a person opens their profile with a cover image, a larger photo, a short bio, and how many projects and followers they have.",
+      "expectedComponents": ["PersonCard", ["Sheet", "SheetIOS", "Dialog"]],
+      "complexity": "complex"
+    },
+    {
+      "id": "delete-project",
+      "category": "workflow",
+      "prompt": "On a project's detail screen, add a way to delete the project. Before anything is removed, ask the person to confirm, naming the project and saying that it cannot be undone. Once it is deleted, show a short message that it is gone.",
+      "expectedComponents": [
+        ["useConfirm", "ConfirmDialog"],
+        ["useToast", "Toast"],
+        "Button"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "services-dashboard",
+      "category": "dashboard",
+      "prompt": "Build an overview dashboard for a hosting service: six services in a grid, each tile with the service name, its region, uptime over the last 30 days and a status (operational, degraded or down) that reads at a glance. On a phone the grid is one column; on wider screens two or three.",
+      "expectedComponents": ["Card", ["Badge", "StatusIndicator"]],
+      "complexity": "moderate"
+    }
+  ]
+}

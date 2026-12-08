@@ -1,0 +1,18 @@
+example/src/InvoiceCard.tsx:8  raw px length  18px
+example/src/InvoiceCard.tsx:8  raw rem/em length  22rem
+example/src/InvoiceCard.tsx:9  off-grid length  gap-1.5
+example/src/InvoiceCard.tsx:11  z-index literal  z-50
+example/src/InvoiceCard.tsx:11  default Tailwind colour  bg-amber-500
+example/src/InvoiceCard.tsx:11  default Tailwind colour  text-black
+example/src/InvoiceCard.tsx:15  hex colour  #a39e98
+example/src/InvoiceCard.tsx:18  duration or easing literal  duration-200
+
+sable lint: 8 findings in 1 file (2 files checked).
+  1  raw px length
+  1  raw rem/em length
+  1  off-grid length
+  1  z-index literal
+  2  default Tailwind colour
+  1  hex colour
+  1  duration or easing literal
+Use a Sable token (a utility such as p-4 or bg-surface, or var(--space-4)), or mark a deliberate exception with `// token-lint: allow — <reason>`.

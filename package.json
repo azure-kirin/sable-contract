@@ -1,0 +1,27 @@
+{
+  "name": "sable-contract",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The contract, the token lint and the agent bench of the Sable design system.",
+  "type": "module",
+  "license": "MIT AND CC-BY-4.0",
+  "author": "Mariia Bubley",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/azure-kirin/sable-contract.git"
+  },
+  "bin": {
+    "sable": "./bin/sable.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "check:links": "node scripts/check-links.mjs",
+    "example": "node bin/sable.mjs lint example"
+  },
+  "devDependencies": {
+    "vitest": "5.1.2"
+  }
+}

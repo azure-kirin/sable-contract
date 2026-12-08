@@ -1,0 +1,19 @@
+{
+  "configs": [
+    {
+      "id": "none",
+      "description": "No instruction file: no AGENTS.md at the project root, and the copy inside node_modules/@sable/ui is removed.",
+      "source": null
+    },
+    {
+      "id": "current",
+      "description": "The AGENTS.md before the cut (main at b7d920f, frozen in configs/AGENTS.before-cut.md), placed at the project root and over the package's copy.",
+      "source": "bench:configs/AGENTS.before-cut.md"
+    },
+    {
+      "id": "cut",
+      "description": "The repo's AGENTS.md at the commit under test (the cut, section 5 step 3 of docs/research/agent-readiness.md), copied at run time to the project root (the package's copy is the same file).",
+      "source": "repo:AGENTS.md"
+    }
+  ]
+}
